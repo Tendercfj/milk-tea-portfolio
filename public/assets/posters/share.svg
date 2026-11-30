@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f6f4ef"/>
+  <g fill="none" stroke="#24221f" stroke-opacity=".16">
+    <path d="M64 140H1136M64 549H1136M795 180V510"/>
+    <path d="M64 48V60M58 54H70M1136 48V60M1130 54H1142M64 578V590M58 584H70M1136 578V590M1130 584H1142"/>
+  </g>
+  <g font-family="Arial, 'PingFang SC', sans-serif" fill="#24221f">
+    <text x="64" y="105" font-size="38" font-weight="700" letter-spacing="-2">WORKS<tspan fill="#b84d32">.</tspan></text>
+    <text x="1136" y="95" text-anchor="end" font-size="12" letter-spacing="3">SELECTED WORK / 2026</text>
+    <text x="64" y="272" font-size="58" font-weight="500" letter-spacing="1">设计与开发</text>
+    <text x="64" y="355" font-size="58" font-weight="500" letter-spacing="1">作品集<tspan fill="#b84d32">。</tspan></text>
+    <text x="67" y="425" font-size="19" fill="#726b62">界面设计 / 交互梳理 / 前端实践</text>
+    <text x="67" y="502" font-size="11" letter-spacing="2" fill="#91887d">INTERFACES, INTERACTIONS &amp; DEVELOPMENT.</text>
+    <text x="64" y="587" font-size="12" fill="#726b62">茶饮点单 · 概念案例</text>
+    <text x="1136" y="587" text-anchor="end" font-size="11" fill="#91887d">虚构品牌与演示数据</text>
+  </g>
+  <g transform="translate(849 206)">
+    <rect x="0" y="0" width="251" height="251" rx="3" fill="#ede8de"/>
+    <path d="M62 187 189 60M62 60h127v127" fill="none" stroke="#b84d32" stroke-width="32" stroke-linecap="square"/>
+    <rect x="21" y="21" width="209" height="209" fill="none" stroke="#b84d32" stroke-opacity=".18"/>
+    <circle cx="230" cy="21" r="5" fill="#24221f"/>
+    <circle cx="21" cy="230" r="5" fill="#24221f"/>
+  </g>
+</svg>
